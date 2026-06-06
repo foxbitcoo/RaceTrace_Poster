@@ -5,7 +5,7 @@ description: Create high-impact RaceTrace sports posters from certificates, resu
 
 # RaceTrace Poster
 
-Version marker: `racetrace-poster-2026-06-06-imagegen-contract`.
+Version marker: `racetrace-poster-2.0`.
 
 Turn certificates, route maps, runner photos, and achievement data into high-impact sports posters. The default style is torn-paper editorial collage with loud typography, real-person cutouts, readable stats, and authentic sport evidence.
 

@@ -1,6 +1,6 @@
 # RaceTrace Poster
 
-Version: 2026-06-06 imagegen contract
+Version: 2.0
 
 将运动证书、结果截图、真实证据资产和人物照片生成高冲击撕纸风运动海报的 Codex Skill。
 
@@ -47,6 +47,11 @@ Use $racetrace-poster to create a high-impact sports poster from my result scree
 
 The installable skill is `racetrace-poster/`. Root-level examples are for GitHub readers.
 The package intentionally does not ship bundled private reference images; user-supplied mood images can still be used as loose direction.
+
+## Iteration History
+
+- `2.0`: Expands RaceTrace beyond trail running into a multi-sport poster workflow. Adds sport-specific evidence routing, visual-first generation, identity-preserve repair, stricter QA, and clearer public/private publishing boundaries.
+- `1.0`: Initial trail-running poster workflow focused on certificate data, real route preservation, athlete photo references, and torn-paper poster candidates.
 
 ## Report Bad Outputs
 
