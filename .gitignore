@@ -1,3 +1,13 @@
 outputs/
 posters/
 .DS_Store
+local-backups/
+racetrace-poster-test/
+racetrace-output-*/
+source-contact-sheet.jpg
+/references/
+/scripts/
+/test-corpus/
+racetrace-*-retrospective.md
+xhs-note-*.html
+*.tmp

@@ -1,18 +1,20 @@
 # RaceTrace Poster
 
-Version: 1.0
+Version: 2026-06-06 imagegen contract
 
-将越野跑证书、真实轨迹和人物照片生成高冲击运动海报的 Codex Skill。
+将运动证书、结果截图、真实证据资产和人物照片生成高冲击撕纸风运动海报的 Codex Skill。
 
-A Codex Skill for creating high-impact sports posters from trail race certificates, real routes, and runner photos.
+A Codex Skill for creating high-impact torn-paper sports posters from race certificates, result screenshots, authentic evidence assets, and athlete photos.
 
 ## What It Does
 
 - Extracts race data from certificates or result screenshots.
-- Preserves real route maps instead of inventing fake tracks.
-- Uses runner photos as real-person references, with cutout-first compositing when identity matters.
+- Supports trail running, road running, cycling, triathlon, HYROX, swimming, hiking, racket sports, and fitness-style achievements.
+- Preserves real route/course/evidence assets instead of inventing fake tracks or sport diagrams.
+- Uses athlete photos as real-person references, with cutout-first compositing and identity repair when face fidelity matters.
 - Generates multiple poster candidates by default: horizontal and vertical.
-- Checks results for face fidelity, route accuracy, data readability, and sports impact.
+- Treats local scripts as correction tools only; final candidates should come from image generation or identity-preserve edits.
+- Checks results for face fidelity, evidence accuracy, data readability, and sports poster impact.
 
 ## Install
 
@@ -26,7 +28,7 @@ cp -R ./racetrace-poster "${CODEX_HOME:-$HOME/.codex}/skills/"
 Use it in Codex:
 
 ```text
-Use $racetrace-poster to create a high-impact sports poster from my certificate and runner photos.
+Use $racetrace-poster to create a high-impact sports poster from my result screenshot and athlete photos.
 ```
 
 ## Structure
@@ -34,6 +36,7 @@ Use $racetrace-poster to create a high-impact sports poster from my certificate 
 ```text
 .
 ├── README.md
+├── VERSION
 ├── examples/
 │   └── prompts.md
 └── racetrace-poster/
@@ -43,4 +46,14 @@ Use $racetrace-poster to create a high-impact sports poster from my certificate 
 ```
 
 The installable skill is `racetrace-poster/`. Root-level examples are for GitHub readers.
-The 1.0 package intentionally does not ship bundled reference images; user-supplied mood images can still be used as loose direction.
+The package intentionally does not ship bundled private reference images; user-supplied mood images can still be used as loose direction.
+
+## Report Bad Outputs
+
+When a generated poster fails, ask Codex to capture an issue draft:
+
+```text
+Use $racetrace-poster. Report to Issue: face drifted and the poster became a clean scorecard instead of a torn-paper sports poster.
+```
+
+Do not include private photos, certificates, or personal result screenshots in public issues unless you explicitly intend to share them.

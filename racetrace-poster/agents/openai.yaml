@@ -1,4 +1,4 @@
 interface:
   display_name: "RaceTrace Poster"
   short_description: "High-impact sports poster maker"
-  default_prompt: "Use $racetrace-poster to create a high-impact sports poster from my certificate and runner photos."
+  default_prompt: "Use $racetrace-poster to plan a high-impact sports poster from my certificate, result screenshot, and athlete photos. Do not generate images yet."
