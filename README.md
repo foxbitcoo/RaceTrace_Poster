@@ -1,5 +1,7 @@
 # RaceTrace Poster
 
+[![skills.sh](https://skills.sh/b/foxbitcoo/RaceTrace_Poster)](https://skills.sh/foxbitcoo/RaceTrace_Poster)
+
 Version: 2.0
 
 将运动证书、结果截图、真实证据资产和人物照片生成高冲击撕纸风运动海报的 Codex Skill。
