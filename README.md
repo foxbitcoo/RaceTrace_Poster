@@ -1,6 +1,6 @@
 # RaceTrace Poster
 
-[![skills.sh](https://skills.sh/b/foxbitcoo/RaceTrace_Poster)](https://skills.sh/foxbitcoo/RaceTrace_Poster)
+[![skills.sh](https://skills.sh/b/foxbitcoo/racetrace_poster)](https://skills.sh/foxbitcoo/racetrace_poster/racetrace-poster)
 
 Version: 2.0
 
